@@ -56,14 +56,15 @@ The project was developed using **Agile** methodologies across two development s
 
 As part of a six-person Agile development team, I contributed to the successful delivery of the UTCS prototype by:
 
-- Designed and developed the user interface using **PrimeFaces**, **HTML**, and **CSS**, creating intuitive layouts, responsive forms, and consistent user experiences.
+- Served as **Scrum Master during Sprint 2**, facilitating sprint planning, coordinating team activities, tracking progress, and helping ensure project milestones were delivered on schedule.
+- Collaborated throughout two Agile development sprints using **Jira** for task management and **GitHub** and **Bitbucket** for version control and team collaboration.
+- Designed and developed the user interface using **PrimeFaces**, **HTML**, and **CSS**, creating intuitive layouts, responsive forms, and a consistent user experience.
 - Developed the workspace booking workflow, including **date and time selection** and **PayPal payment integration**.
 - Implemented secure **role-based authentication** and **session management** for Member, Administrator, and Management users.
-- Built reusable **JavaBeans** backing logic connecting the frontend with business logic.
-- Developed server-side validation and user feedback messages to improve usability.
+- Built reusable **JavaBeans** backing logic to connect the frontend with application functionality while maintaining clean and modular code.
+- Developed server-side validation and user feedback mechanisms to improve usability.
 - Created automated **JUnit** unit tests, achieving **80%+ code coverage** to improve application reliability and maintainability.
-- Collaborated using **Agile**, **Jira**, **GitHub**, and **Bitbucket** throughout two development sprints.
-- Contributed to the application's architecture with future scalability in mind, supporting potential expansion such as café services and additional workspace management features.
+- Contributed to the system architecture with future scalability in mind, enabling future enhancements such as café service integration and expanded workspace management features.
 
 ---
 

@@ -1,50 +1,128 @@
-# 🏙️ Team 5 – UrbanTech Co-Working Spaces (UTCS) Management System  
+# UrbanTech Co-Working Spaces (UTCS) Management System (Team 5)
 
-[![Landing Page](https://github.com/IvanLapickij/UTCS/blob/main/GH_IMAGES/img1_landingPage.png)](https://github.com/IvanLapickij/UTCS/blob/main/GH_IMAGES/img1_landingPage.png)
+![Landing Page](Project_Images/img1_landingPage.png)
 
-A prototype **management system** for UrbanTech Co-Working Spaces, developed by a team of six.  
-During the *Certificate in Software Engineering (Level 8) summer course*, delivered by **TUS (Technological University of Shannon – Midlands Athlone)**, **Technology Ireland ICT Skillnet**, and **Ericsson**.  
-The system was designed to replace paper-based processes with a modern IT solution for **workspace reservations, member management, and financial reporting**.  
+A web-based management system prototype developed by a team of six during the **Certificate in Software Engineering (Level 8)** programme delivered by **Technological University of the Shannon (TUS) Midlands Athlone**, **Technology Ireland ICT Skillnet**, and **Ericsson**.
 
----
-
-## ✨ Key Features  
-[![Manager Login](https://github.com/IvanLapickij/UTCS/blob/main/GH_IMAGES/img2_manager_login.png)](https://github.com/IvanLapickij/UTCS/blob/main/GH_IMAGES/img2_manager_login.png)
-
-- 👤 **Member Registration** – users can sign up and manage profiles  
-- 💺 **Workspace Booking** – reservation system with **PayPal** payment integration  
-- 🛠️ **Admin Control** – update listings and pricing for online advertising  
-- 🌐 **Service Browsing** – view co-working spaces and amenities before registering  
-- 📊 **Financial Reporting** – monthly reports accessible to management  
+The application replaces traditional paper-based processes with a digital platform for managing co-working spaces, workspace reservations, member registration, administration, and financial reporting.
 
 ---
 
-## 🖥️ Tech Stack  
-[![Financial Report](https://github.com/IvanLapickij/UTCS/blob/main/GH_IMAGES/img3_manager_financialReport.png)](https://github.com/IvanLapickij/UTCS/blob/main/GH_IMAGES/img3_manager_financialReport.png)
+## Features
 
-- ☕ **Java** (JavaBeans)  
-- 🌐 **Tomcat Server**  
-- 🎨 **PrimeFaces Framework** + HTML/CSS  
-- 📂 **ArrayLists** with pre-populated data (no database)  
+![Manager Login](Project_Images/img2_manager_login.png)
 
----
-
-## 🔧 Process & Tools  
-[![Member Workspace View](https://github.com/IvanLapickij/UTCS/blob/main/GH_IMAGES/img4_member_viewWorkspaces.png)](https://github.com/IvanLapickij/UTCS/blob/main/GH_IMAGES/img4_member_viewWorkspaces.png)
-
-- 📌 **Agile Methodology** – developed across 2 sprints  
-- 📋 **Jira** – task tracking and sprint planning  
-- 🔄 **Bitbucket & GitHub** – version control and collaboration  
+- Secure role-based authentication (Member, Administrator, Management)
+- Member registration and profile management
+- Workspace browsing and reservation system
+- PayPal payment integration
+- Administrative management of workspace listings and pricing
+- Monthly financial reporting
+- Session validation and secure user authentication
+- Responsive user interface built with PrimeFaces
 
 ---
 
-## 🚀 Contributions  
-As part of a **team of six developers**, I contributed significantly to the successful delivery of the UTCS prototype:  
+## Tech Stack
 
-- 👥 **Team Collaboration** – worked in an Agile environment across 2 sprints, using Jira for task tracking and GitHub/Bitbucket for version control  
-- 💺 **Developed Functional Booking System** – implemented workspace reservation flow, including date/time selection and PayPal payment integration  
-- 🔐 **Secure Login** – designed and implemented role-based access (Member, Admin, Management) with session validation  
-- 💬 **User Feedback & UX** – built clear, intuitive PrimeFaces UI components with consistent layouts and real-time validation messages  
-- 🧪 **Testing & Quality Assurance** – created automated unit tests with **JUnit**, achieving **80%+ code coverage** to ensure robustness and maintainability  
-- 📈 **Scalability Considerations** – ensured system design could support future expansion (e.g., café service integration)  
+![Financial Report](Project_Images/img3_manager_financialReport.png)
 
+| Category | Technologies |
+|----------|--------------|
+| Backend | Java, JavaBeans |
+| Frontend | PrimeFaces, HTML, CSS |
+| Server | Apache Tomcat |
+| Testing | JUnit |
+| Data Storage | Java ArrayLists (pre-populated data) |
+| Project Management | Jira |
+| Version Control | Git, GitHub, Bitbucket |
+
+---
+
+## Development Process
+
+![Workspace View](Project_Images/img4_member_viewWorkspaces.png)
+
+The project was developed using **Agile** methodologies across two development sprints.
+
+- Sprint planning and task management using Jira
+- Collaborative development with GitHub and Bitbucket
+- Incremental feature development and testing
+- Team-based code reviews and version control
+
+---
+
+## My Contributions
+
+As part of a six-person Agile development team, I contributed to the successful delivery of the UTCS prototype by:
+
+- Designed and developed the user interface using **PrimeFaces**, **HTML**, and **CSS**, creating intuitive layouts, responsive forms, and consistent user experiences.
+- Developed the workspace booking workflow, including **date and time selection** and **PayPal payment integration**.
+- Implemented secure **role-based authentication** and **session management** for Member, Administrator, and Management users.
+- Built reusable **JavaBeans** backing logic connecting the frontend with business logic.
+- Developed server-side validation and user feedback messages to improve usability.
+- Created automated **JUnit** unit tests, achieving **80%+ code coverage** to improve application reliability and maintainability.
+- Collaborated using **Agile**, **Jira**, **GitHub**, and **Bitbucket** throughout two development sprints.
+- Contributed to the application's architecture with future scalability in mind, supporting potential expansion such as café services and additional workspace management features.
+
+---
+
+## Repository Structure
+
+```text
+UTCS_Ericsson/
+│
+├── Project_Images/
+│   ├── img1_landingPage.png
+│   ├── img2_manager_login.png
+│   ├── img3_manager_financialReport.png
+│   └── img4_member_viewWorkspaces.png
+│
+├── src/
+├── WebContent/
+├── test/
+├── README.md
+└── ...
+```
+
+---
+
+## Future Improvements
+
+- Replace ArrayLists with PostgreSQL or MySQL
+- Implement RESTful APIs
+- Add email notifications
+- Introduce calendar integration
+- Containerise the application using Docker
+- Deploy to a cloud platform
+- Improve responsive design for mobile devices
+- Add analytics dashboards and reporting
+
+---
+
+## Learning Outcomes
+
+This project provided practical experience in:
+
+- Java web application development
+- JavaBeans architecture
+- PrimeFaces UI development
+- Role-based authentication and session management
+- Payment gateway integration
+- Agile software development
+- Sprint planning with Jira
+- Collaborative software engineering using Git and Bitbucket
+- Unit testing with JUnit
+- Team-based software development
+
+---
+
+## Acknowledgements
+
+This project was completed as part of the **Certificate in Software Engineering (Level 8)** programme delivered by:
+
+- Technological University of the Shannon (TUS) Midlands Athlone
+- Technology Ireland ICT Skillnet
+- Ericsson
+
+Developed by **Team 5**.
